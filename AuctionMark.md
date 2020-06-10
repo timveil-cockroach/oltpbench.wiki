@@ -1,12 +1,13 @@
 # AuctionMark
 
-AuctionMark benchmark is an Online Transaction Processing (OLTP) workload that simulates the activities found in a well-known auction site.
+> AuctionMark benchmark is an Online Transaction Processing (OLTP) workload that simulates the activities found in a well-known auction site.
 
 https://hstore.cs.brown.edu/projects/auctionmark/
 
-## Supported Databases
-
-## Baseline Results
+## Tested Databases
+* [PostgreSQL](https://www.postgresql.org/)
+* [MySQL](https://www.mysql.com/products/community/)
+* [CockroachDB](https://www.cockroachlabs.com/)
 
 ## Schema
 
