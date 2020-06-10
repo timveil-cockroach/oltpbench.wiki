@@ -1,6 +1,6 @@
 Available benchmarks:
 
-* [AuctionMark](https://github.com/timveil-cockroach/oltpbench/wiki/AuctionMarkk)
+* [AuctionMark](https://github.com/timveil-cockroach/oltpbench/wiki/AuctionMark)
 * [CH-benCHmark](https://github.com/timveil-cockroach/oltpbench/wiki/CH-benCHmark)
 * [Epinions.com](https://github.com/timveil-cockroach/oltpbench/wiki/epinions)
 * [NoOp](https://github.com/timveil-cockroach/oltpbench/wiki/NoOp)
