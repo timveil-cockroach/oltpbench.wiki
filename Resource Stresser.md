@@ -11,4 +11,4 @@
 
 ## Schema
 
-[[https://raw.githubusercontent.com/wiki/timveil-cockroach/oltpbench/img/resourcestresser.png|alt=noop]]
+[[https://raw.githubusercontent.com/wiki/timveil-cockroach/oltpbench/img/resourcestresser.png|alt=Resource Stresser]]
