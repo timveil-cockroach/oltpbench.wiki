@@ -14,4 +14,4 @@
 
 ## Schema
 
-[[https://raw.githubusercontent.com/wiki/timveil-cockroach/oltpbench/img/epinions.png|alt=AuctionMark]]
+[[https://raw.githubusercontent.com/wiki/timveil-cockroach/oltpbench/img/epinions.png|alt=epinions.com]]
