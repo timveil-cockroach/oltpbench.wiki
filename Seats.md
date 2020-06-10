@@ -1,4 +1,4 @@
-# Seats
+# Stonebraker Electronic Airline Ticketing System (SEATS)
 
 > The SEATS benchmark models an airline ticketing system where customers search for flights and make on-line reservations [35]. It consists of eight tables and six transaction types. Approximately 60% of the transactions are read-only (e.g., customers searching for open seats), while the other 40% involve creating, updating, and deleting reservation records. 
 
