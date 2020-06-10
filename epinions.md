@@ -4,7 +4,8 @@
 
 > This workload emerged from one of the original “social networking” websites and thus provides an interesting challenge for relational DBMSs. It is similar to the Twitter benchmark, except that its many-to-many relationships are traversed using SQL joins (as opposed to application-side joins), and it has more complex interactions between its tables.
 
-https://en.wikipedia.org/wiki/Epinions
+* http://www.vldb.org/pvldb/vol7/p277-difallah.pdf
+* https://en.wikipedia.org/wiki/Epinions
 
 ## Tested Databases
 * [PostgreSQL](https://www.postgresql.org/)
