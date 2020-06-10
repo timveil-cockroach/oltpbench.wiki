@@ -10,4 +10,4 @@ https://hstore.cs.brown.edu/projects/auctionmark/
 
 ## Schema
 
-[[https://github.com/timveil-cockroach/oltpbench.wiki/blob/master/img/auctionmark.png|alt=AuctionMark]]
+[[https://raw.githubusercontent.com/wiki/timveil-cockroach/oltpbench/img/auctionmark.png|alt=AuctionMark]]
