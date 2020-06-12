@@ -5,7 +5,7 @@ Available benchmarks:
 * [Epinions.com](https://github.com/timveil-cockroach/oltpbench/wiki/epinions)
 * [NoOp](https://github.com/timveil-cockroach/oltpbench/wiki/NoOp)
 * [ResourceStresser](https://github.com/timveil-cockroach/oltpbench/wiki/Resource-Stresser)
-* [Seats](https://github.com/timveil-cockroach/oltpbench/wiki/Seats)
+* [SEATS](https://github.com/timveil-cockroach/oltpbench/wiki/Seats)
 * [SIBench](https://github.com/timveil-cockroach/oltpbench/wiki/SIBench)
 * [SmallBank](https://github.com/timveil-cockroach/oltpbench/wiki/SmallBank)
 * [TATP](https://github.com/timveil-cockroach/oltpbench/wiki/TATP)
